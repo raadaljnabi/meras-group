@@ -1,0 +1,422 @@
+{
+ "settings": {
+  "hero": {
+   "title": {
+    "ar": "خبرة تُبنى\nبالممارسة.",
+    "en": "Experience,\nbuilt by doing."
+   },
+   "sub": {
+    "ar": "مِراس مجموعة عراقية من بغداد. نصمم ونبني، ندير مطاعم ومقاهي، ونطوّر برامج يشتغل بيها أصحاب المحلات كل يوم.",
+    "en": "Meras is an Iraqi group based in Baghdad. We design and build, run restaurants and cafés, and make software that shop owners use every day."
+   },
+   "button": {
+    "ar": "تعرّف على أقسامنا",
+    "en": "Explore our divisions"
+   },
+   "image": "/u/sbaisle.jpg"
+  },
+  "about": {
+   "lead": {
+    "ar": "«مِراس» بالعربي هي الخبرة اللي تجي من الممارسة. وهذا اللي نشتغل بيه: كل قسم بالمجموعة طلع من شغل حقيقي، وكل منتج جربناه بمشاريعنا ومحلاتنا قبل ما يوصل لغيرنا.",
+    "en": "In Arabic, “Meras” means skill earned through practice. That is how we work: every division grew out of real work, and every product runs in our own projects and shops before it reaches anyone else."
+   },
+   "body": {
+    "ar": "بدينا بالعمارة والتصميم الداخلي، وكبرنا لمطاعم ومقاهي نديرها بنفسنا. ومن مشاكل التشغيل اليومية بيها ولدت مِراس للبرمجيات، اللي تصنع أنظمة كاشير ومخازن وتطبيقات للسوق العراقي.",
+    "en": "We started in architecture and interior design, then opened restaurants and cafés that we run ourselves. Their day-to-day problems gave rise to Meras Software, which builds point-of-sale, inventory and consumer apps for the Iraqi market."
+   }
+  },
+  "stats": [
+   {
+    "num": "3",
+    "label": {
+     "ar": "أقسام تحت اسم واحد",
+     "en": "Divisions under one name"
+    }
+   },
+   {
+    "num": "4",
+    "label": {
+     "ar": "منتجات برمجية",
+     "en": "Software products"
+    }
+   },
+   {
+    "num": "2",
+    "label": {
+     "ar": "علامات ضيافة",
+     "en": "Hospitality brands"
+    }
+   },
+   {
+    "num": "[سنة]",
+    "label": {
+     "ar": "سنة التأسيس، بغداد",
+     "en": "Founded in Baghdad"
+    }
+   }
+  ],
+  "ceo": {
+   "name": {
+    "ar": "[اسم المدير]",
+    "en": "[CEO name]"
+   },
+   "title": {
+    "ar": "المؤسس والمدير التنفيذي، مجموعة مِراس",
+    "en": "Founder and CEO, Meras Group"
+   },
+   "quote": {
+    "ar": "«ما نبيع شي ما اشتغلنا بيه بإيدينا.»",
+    "en": "“We don’t sell anything we haven’t worked with ourselves.”"
+   },
+   "body": {
+    "ar": "بدينا مِراس بمشاريع تصميم وتشطيب ببغداد، وتعلمنا من كل موقع إن العميل يريد شي واحد: يعرف وين وصل شغله ووين راحت فلوسه. فبنينا نظام يخليه يشوف هالشي بنفسه.\n\nومن فتحنا مطاعمنا، واجهنا نفس المشكلة بشكل ثاني: كاشير ومخزن وحسابات ما تحچي ويا بعض. فسوّينا طبلة، وبعدها رف للماركتات. اليوم هذي الأنظمة تشتغل عندنا وعند غيرنا.\n\nهدفنا نبني شركات عراقية تشتغل بوضوح، وتعطي للعميل نفس الجودة اللي نريدها لنفسنا.",
+    "en": "We started Meras with design and fit-out projects in Baghdad. Every site taught us that clients want one thing: to know where their project stands and where their money went. So we built a system that lets them see it for themselves.\n\nWhen we opened our restaurants, we met the same problem in another form: a till, a stockroom and accounts that didn’t talk to each other. So we built Tabla, then Rafa for markets. Today these systems run in our shops and in others’.\n\nOur aim is to build Iraqi companies that work transparently and give every client the quality we want for ourselves."
+   },
+   "photo": ""
+  },
+  "contact": {
+   "phones": [
+    "0773 336 6900",
+    "0770 982 1240"
+   ],
+   "email": "",
+   "address": {
+    "ar": "بغداد",
+    "en": "Baghdad"
+   },
+   "whatsapp": "07733366900",
+   "note": {
+    "ar": "اختار القسم، ونرد عليك خلال يومين عمل.",
+    "en": "Choose a division and we’ll reply within two working days."
+   }
+  },
+  "social": {
+   "instagram": "",
+   "facebook": "",
+   "linkedin": "",
+   "tiktok": "",
+   "x": "",
+   "youtube": ""
+  },
+  "seo": {
+   "title": {
+    "ar": "مجموعة مِراس",
+    "en": "Meras Group"
+   },
+   "desc": {
+    "ar": "مِراس مجموعة عراقية: عمارة وتصميم داخلي، ضيافة، وبرمجيات.",
+    "en": "Meras is an Iraqi group: architecture and interiors, hospitality, and software."
+   },
+   "image": "/u/sbfront.jpg"
+  },
+  "show": {
+   "about": true,
+   "stats": true,
+   "divisions": true,
+   "brands": true,
+   "ceo": true,
+   "projects": true,
+   "news": true,
+   "milestones": true,
+   "contact": true
+  },
+  "colorPhotos": false,
+  "footer": {
+   "ar": "مجموعة عراقية، بغداد.",
+   "en": "An Iraqi group, Baghdad."
+  }
+ },
+ "divisions": [
+  {
+   "id": "dc2ba95bd4a5",
+   "name": {
+    "ar": "مِراس للهندسة والعمارة",
+    "en": "Meras Architecture & Interiors"
+   },
+   "label": "Meras Architecture & Interiors",
+   "desc": {
+    "ar": "تصميم داخلي وخارجي، تشطيب كامل من الهيكل للتسليم، مطابخ وأثاث حسب القياس. وكل عميل عنده حساب يتابع بيه مراحل مشروعه وأسعاره ودفعاته.",
+    "en": "Interior and exterior design, full fit-out from shell to handover, and made-to-measure kitchens and furniture. Every client gets an account to follow their project’s stages, prices and payments."
+   },
+   "tags": {
+    "ar": "تصميم داخلي · تشطيب · مطابخ · أثاث · واجهات · إظهار ثلاثي الأبعاد",
+    "en": "Interior design, fit-out, kitchens, furniture, facades, 3D visualisation"
+   },
+   "image": "/u/sbcashier.jpg",
+   "url": "https://arch.meras.group",
+   "items": [],
+   "visible": true
+  },
+  {
+   "id": "9983a92bfb39",
+   "name": {
+    "ar": "مِراس للضيافة",
+    "en": "Meras Hospitality"
+   },
+   "label": "Meras Hospitality",
+   "desc": {
+    "ar": "مطاعم ومقاهي بهوية خاصة لكل علامة، نديرها بأنفسنا من المطبخ للخدمة.",
+    "en": "Restaurants and cafés, each with its own identity, run by our own teams from kitchen to service."
+   },
+   "tags": {
+    "ar": "",
+    "en": ""
+   },
+   "image": "",
+   "url": "",
+   "items": [
+    {
+     "name": {
+      "ar": "بانزي",
+      "en": "Bunzy"
+     },
+     "desc": {
+      "ar": "برگر، الداوودي",
+      "en": "Burgers, Dawoodi"
+     },
+     "url": "https://bunzy.meras.group"
+    },
+    {
+     "name": {
+      "ar": "تراي إسبريسو",
+      "en": "Tray Espresso"
+     },
+     "desc": {
+      "ar": "قهوة",
+      "en": "Coffee"
+     },
+     "url": ""
+    }
+   ],
+   "visible": true
+  },
+  {
+   "id": "2893f73e8097",
+   "name": {
+    "ar": "مِراس للبرمجيات",
+    "en": "Meras Software"
+   },
+   "label": "Meras Tech",
+   "desc": {
+    "ar": "أنظمة وتطبيقات عراقية بالعربي وبالدينار، لمحلاتنا ولعملائنا: كاشير ومخازن وطلبات وإدارة مشاريع.",
+    "en": "Iraqi software in Arabic and in dinars, for our own shops and our clients: point of sale, inventory, ordering and project management."
+   },
+   "tags": {
+    "ar": "",
+    "en": ""
+   },
+   "image": "/u/tablapos.jpg",
+   "url": "",
+   "items": [
+    {
+     "name": {
+      "ar": "طبلة",
+      "en": "Tabla"
+     },
+     "desc": {
+      "ar": "نظام المطاعم",
+      "en": "Restaurant system"
+     },
+     "url": "https://tabla.meras.group"
+    },
+    {
+     "name": {
+      "ar": "رف",
+      "en": "Rafa"
+     },
+     "desc": {
+      "ar": "نظام الماركتات",
+      "en": "Market system"
+     },
+     "url": "https://rafa.meras.group"
+    },
+    {
+     "name": {
+      "ar": "نظام إدارة المشاريع",
+      "en": "Project management"
+     },
+     "desc": {
+      "ar": "للمقاولين وشركات التشطيب",
+      "en": "For contractors and fit-out firms"
+     },
+     "url": "https://arch.meras.group"
+    },
+    {
+     "name": {
+      "ar": "سجكس",
+      "en": "SUGG.X"
+     },
+     "desc": {
+      "ar": "تطبيق المطاعم والطلعات",
+      "en": "Dining and outings app"
+     },
+     "url": "https://suggx.com"
+    }
+   ],
+   "visible": true
+  }
+ ],
+ "brands": [
+  {
+   "id": "e985453dda0e",
+   "name": {
+    "ar": "طبلة",
+    "en": "Tabla"
+   },
+   "logo": "/u/tablalogo.png",
+   "url": "https://tabla.meras.group",
+   "visible": true
+  },
+  {
+   "id": "3f3e28a23cac",
+   "name": {
+    "ar": "رف",
+    "en": "Rafa"
+   },
+   "logo": "/u/rafalogo.png",
+   "url": "https://rafa.meras.group",
+   "visible": true
+  },
+  {
+   "id": "f886d3fd28d7",
+   "name": {
+    "ar": "إدارة المشاريع",
+    "en": "Meras PM"
+   },
+   "logo": "",
+   "url": "https://arch.meras.group",
+   "visible": true
+  },
+  {
+   "id": "7d9068bdfddb",
+   "name": {
+    "ar": "SUGG.X",
+    "en": "SUGG.X"
+   },
+   "logo": "",
+   "url": "https://suggx.com",
+   "visible": true
+  },
+  {
+   "id": "896f86d90fee",
+   "name": {
+    "ar": "بانزي",
+    "en": "BUNZY"
+   },
+   "logo": "",
+   "url": "https://bunzy.meras.group",
+   "visible": true
+  },
+  {
+   "id": "238d6fba85b6",
+   "name": {
+    "ar": "تراي إسبريسو",
+    "en": "TRAY ESPRESSO"
+   },
+   "logo": "",
+   "url": "",
+   "visible": true
+  }
+ ],
+ "projects": [
+  {
+   "id": "75bc788339d8",
+   "slug": "sanabel-interior",
+   "title": {
+    "ar": "سنابل الطاحونة",
+    "en": "Sanabel Al-Tahouna"
+   },
+   "division": "dc2ba95bd4a5",
+   "category": {
+    "ar": "تصميم داخلي، مخبز وحلويات",
+    "en": "Interior design, bakery and patisserie"
+   },
+   "location": {
+    "ar": "بغداد",
+    "en": "Baghdad"
+   },
+   "year": "2026",
+   "summary": {
+    "ar": "تصميم داخلي متكامل لمخبز وحلويات: الألوان، الرفوف، الإنارة، الكاونترات ومنطقة الكاشير.",
+    "en": "A complete interior for a bakery and patisserie: colours, shelving, lighting, counters and the cashier area."
+   },
+   "body": {
+    "ar": "صممنا الفرع كامل بإظهار ثلاثي الأبعاد قبل التنفيذ: جدار الشعار البرتقالي، رفوف الخبز المقوّسة، الإنارة الخطية المخفية، وكاونترات الحلويات والكاشير.\n\nالهدف كان مساحة تبين المنتج أول ما يدخل الزبون، وتخلي الحركة بين الخبز والحلويات والكاشير سهلة.",
+    "en": "We designed the whole branch in 3D before fit-out: the orange logo wall, arched bread shelving, hidden linear lighting, and the patisserie and cashier counters.\n\nThe aim was a space that puts the product first from the moment a customer walks in, with easy movement between bread, patisserie and the till."
+   },
+   "cover": "/u/sbfront.jpg",
+   "gallery": [
+    "/u/sbhall.jpg",
+    "/u/sboven.jpg",
+    "/u/sbcashier.jpg",
+    "/u/sblinear.jpg",
+    "/u/sbfacade.jpg",
+    "/u/sbaisle.jpg"
+   ],
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "637e10bd79c3",
+   "slug": "sanabel-orders-app",
+   "title": {
+    "ar": "تطبيق طلبات سنابل الطاحونة",
+    "en": "Sanabel Al-Tahouna ordering app"
+   },
+   "division": "2893f73e8097",
+   "category": {
+    "ar": "تطبيق طلبات وتوصيل",
+    "en": "Ordering and delivery app"
+   },
+   "location": {
+    "ar": "بغداد",
+    "en": "Baghdad"
+   },
+   "year": "2026",
+   "summary": {
+    "ar": "تطبيق يطلب بيه التجار، من مطاعم وماركتات، منتجات سنابل الطاحونة ويوصلهم للباب.",
+    "en": "An app where merchants, from restaurants to markets, order Sanabel Al-Tahouna products for delivery."
+   },
+   "body": {
+    "ar": "التاجر يسجّل بياناته وبيانات متجره وموقعه على الخريطة، ويرفع وثيقة الاعتماد، ويتأكد رقمه برمز يوصله على الواتساب. الحساب يبقى قيد المراجعة لحد ما توافق الإدارة، وبعدها يطلب مباشرة.\n\nوللإدارة لوحة تحكم تراجع بيها الحسابات والطلبات والتوصيل.",
+    "en": "Merchants register their details and store location on a map, upload an ID or licence, and confirm their number with a WhatsApp code. Accounts stay under review until approved, then they can order directly.\n\nThe management team has a dashboard to review accounts, orders and deliveries."
+   },
+   "cover": "",
+   "gallery": [],
+   "featured": true,
+   "visible": true
+  },
+  {
+   "id": "3377d7bfd432",
+   "slug": "sanabel-cake-operations",
+   "title": {
+    "ar": "نظام الكيك والإنتاج لسنابل الطاحونة",
+    "en": "Sanabel Al-Tahouna cake and production system"
+   },
+   "division": "2893f73e8097",
+   "category": {
+    "ar": "نظام تشغيل داخلي وتطبيق أندرويد",
+    "en": "Operations system and Android app"
+   },
+   "location": {
+    "ar": "بغداد",
+    "en": "Baghdad"
+   },
+   "year": "2026",
+   "summary": {
+    "ar": "نظام واحد يجمع شاشة عرض الكيك وحجوزاته، مطبخ الإنتاج، جرد الصالة وطلبات المستودع، بصلاحيات لكل موظف.",
+    "en": "One system for the cake display and bookings, kitchen production, shift stock counts and warehouse requests, with permissions for every role."
+   },
+   "body": {
+    "ar": "الزبون يختار الكيكة من شاشة العرض، والكاشير يسجل الحجز والعربون، والطلب يوصل لشيف القسم. الصالة تجرد كل شفت، وتطلب من المطبخ والمستودع من نفس التطبيق.\n\nكل موظف يدخل باسمه ويشوف بس الأقسام اللي إله، والمدير يشوف الأرقام كلها بلوحة وحدة.",
+    "en": "Customers pick a cake on the display screen, the cashier records the booking and deposit, and the order goes to the right chef. The shop floor counts stock every shift and orders from the kitchen and warehouse in the same app.\n\nEach employee signs in by name and sees only their sections, while the manager sees every figure on one dashboard."
+   },
+   "cover": "",
+   "gallery": [],
+   "featured": false,
+   "visible": true
+  }
+ ],
+ "news": [],
+ "milestones": []
+}
